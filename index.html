@@ -11,7 +11,10 @@
 <link rel="apple-touch-icon" href="./icon-192.png?v=2">
 
 <!-- MANIFEST ỨNG DỤNG -->
-<link rel="manifest" href="./manifest.json">
+<link rel="manifest" href="./manifest.json?v=3">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="Phòng Hồ Chí Minh">
 
 <title>Phòng Hồ Chí Minh - Tiểu đoàn 5</title>
  <style>
@@ -1721,6 +1724,19 @@ function toggleMusic() {
 music.addEventListener("error", function() {
     musicButton.innerHTML = "❌ Không tìm thấy nhạc";
 });
+</script><!-- KÍCH HOẠT ỨNG DỤNG PWA -->
+<script>
+if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+        navigator.serviceWorker.register("./sw.js", {
+            scope: "./"
+        }).then(function (registration) {
+            console.log("PWA hoạt động thành công:", registration.scope);
+        }).catch(function (error) {
+            console.error("Lỗi đăng ký PWA:", error);
+        });
+    });
+}
 </script>
 
 </body>
