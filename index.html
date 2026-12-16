@@ -928,9 +928,18 @@ button {
 .music-control:hover {
     background: #eaf2ff;
     transform: translateY(-2px);
+}/* KHẮC PHỤC FONT CHỮ TIẾNG VIỆT */
+.brand-name,
+.brand-small,
+.slogan {
+    font-family: Arial, "Segoe UI", sans-serif !important;
+    letter-spacing: 0 !important;
 }
 
-</style>
+.brand-name {
+    font-weight: 800 !important;
+    line-height: 1.4 !important;
+}</style>
  </head>
  <body>
  <!-- NHẠC NỀN -->
@@ -1565,7 +1574,7 @@ if (tenDangNhap) {
  **************************************************/
 
 const RSS_API =
-"https://script.google.com/macros/s/AKfycbyWpt_wLVPeXzDpi1wxHFp8kRiNgPg9Udl_r1NDZlTU8HSMu55nyU5LXcAtqDdz8TZGqg/exec";
+"https://script.google.com/macros/s/AKfycbzjVwFWK5Jo7uPOm6wPU383AFb8aAH7MjnlASWLGYkcovLyJI0fj9uP4072jMk5pLzCSw/exec";
 
 // Hiển thị ngày tháng
 function formatNewsDate(dateString) {
